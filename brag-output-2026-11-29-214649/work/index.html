@@ -1,0 +1,129 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@import url(fonts/local.css);
+:root{--night:#0a0f1e;--gold:#c9a24b}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:#0a0f1e;width:1080px;height:1920px;overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:'Inter',sans-serif}
+.scene{position:absolute;inset:0;display:none}
+.el{position:absolute;opacity:0;left:60px;width:820px;text-align:center}
+.name{font-family:'Anton',sans-serif;text-transform:uppercase;line-height:.96;letter-spacing:.01em}
+.cnt{font-family:'Inter';font-weight:600;font-size:26px;letter-spacing:.3em;text-transform:uppercase}
+.tee{left:150px;top:310px;width:640px;height:800px;object-fit:cover;border-radius:6px;box-shadow:16px 16px 0 #0a0f1e}
+.wt{width:270px;height:338px;object-fit:cover;border-radius:4px}
+.sticker{font-family:'Inter';font-weight:700;font-size:26px;letter-spacing:.14em;text-transform:uppercase;padding:14px 26px;border-radius:999px;white-space:nowrap}
+.btn{display:inline-block;background:#c9a24b;color:#0a0f1e;font-family:'Anton';font-size:68px;text-transform:uppercase;padding:22px 56px;border-radius:8px;box-shadow:10px 10px 0 #fff}
+.url{font-family:'Inter';font-weight:500;font-size:40px;color:#efe7d6}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none;z-index:9}
+</style></head><body><div id="stage">
+<div class="scene" id="h" data-s="0" data-e="2.0" style="background:#c9a24b;color:#0a0f1e">
+  <div class="el cnt" data-k="up" data-t="0" data-d=".2" style="top:640px;color:#0a0f1e">DK FaithWear · Ghana</div>
+  <div class="el name" data-k="slam" data-t="0.0" data-d=".2" style="top:700px;font-size:300px;color:#0a0f1e">Wear</div>
+  <div class="el name" data-k="slam" data-t="0.5" data-d=".2" style="top:960px;font-size:300px;color:#0a0f1e">the</div>
+  <div class="el name" data-k="slam" data-t="1.0" data-d=".2" style="top:1220px;font-size:300px;color:#0b3a84">Word.</div>
+</div>
+<div class="scene" id="d0" data-s="2.0" data-e="3.5" style="background:#6a2bb5;color:#fff">
+  <div class="el cnt" data-k="up" data-t="2.0" data-d=".15" style="top:262px;left:60px;width:200px;text-align:left;color:#fff">01/09</div>
+  <img class="el tee" data-k="pop" data-r="-3" data-t="2.0" data-d=".3" src="img/gwom-purple.jpg">
+  <img class="el tee" data-k="pop" data-r="-3" data-t="3.0" data-d=".12" src="img/gwom-mustard-gold.jpg">
+  <div class="el sticker" data-k="pop" data-r="8" data-t="2.25" data-d=".25" style="top:262px;left:620px;width:auto;background:#fff;color:#6a2bb5">Bestseller</div>
+  <div class="el name" data-k="slam" data-t="2.25" data-d=".2" style="top:1130px;font-size:110px;color:#fff">God Is Working On Me</div>
+</div>
+<div class="scene" id="d1" data-s="3.5" data-e="4.5" style="background:#c9a24b;color:#0a0f1e">
+  <div class="el cnt" data-k="up" data-t="3.5" data-d=".15" style="top:262px;left:60px;width:200px;text-align:left;color:#0a0f1e">02/09</div>
+  <img class="el tee" data-k="pop" data-r="3" data-t="3.5" data-d=".3" src="img/give-burgundy.jpg">
+  <img class="el tee" data-k="pop" data-r="3" data-t="4.0" data-d=".12" src="img/give-sand.jpg">
+  <div class="el sticker" data-k="pop" data-r="8" data-t="3.75" data-d=".25" style="top:262px;left:620px;width:auto;background:#0a0f1e;color:#c9a24b">Bestseller</div>
+  <div class="el name" data-k="slam" data-t="3.75" data-d=".2" style="top:1130px;font-size:200px;color:#0a0f1e">GIVE</div>
+</div>
+<div class="scene" id="d2" data-s="4.5" data-e="5.5" style="background:#0b3a84;color:#fff">
+  <div class="el cnt" data-k="up" data-t="4.5" data-d=".15" style="top:262px;left:60px;width:200px;text-align:left;color:#fff">03/09</div>
+  <img class="el tee" data-k="pop" data-r="-3" data-t="4.5" data-d=".3" src="img/redeemed-black-front.jpg">
+  <img class="el tee" data-k="pop" data-r="-3" data-t="5.0" data-d=".12" src="img/redeemed-white-front.jpg">
+  <div class="el sticker" data-k="pop" data-r="8" data-t="4.75" data-d=".25" style="top:262px;left:620px;width:auto;background:#fff;color:#0b3a84">New</div>
+  <div class="el name" data-k="slam" data-t="4.75" data-d=".2" style="top:1130px;font-size:190px;color:#fff">Redeemed</div>
+</div>
+<div class="scene" id="d3" data-s="5.5" data-e="7.0" style="background:#d9a521;color:#0a0f1e">
+  <div class="el cnt" data-k="up" data-t="5.5" data-d=".15" style="top:262px;left:60px;width:200px;text-align:left;color:#0a0f1e">04/09</div>
+  <img class="el tee" data-k="pop" data-r="3" data-t="5.5" data-d=".3" src="img/puh-cream.jpg">
+  <img class="el tee" data-k="pop" data-r="3" data-t="6.5" data-d=".12" src="img/puh-black-front.jpg">
+  <div class="el sticker" data-k="pop" data-r="8" data-t="5.75" data-d=".25" style="top:262px;left:620px;width:auto;background:#0a0f1e;color:#d9a521">New</div>
+  <div class="el name" data-k="slam" data-t="5.75" data-d=".2" style="top:1130px;font-size:104px;color:#0a0f1e">Pray Until Something Happens</div>
+</div>
+<div class="scene" id="d4" data-s="7.0" data-e="8.0" style="background:#f6ecd6;color:#0a0f1e">
+  <div class="el cnt" data-k="up" data-t="7.0" data-d=".15" style="top:262px;left:60px;width:200px;text-align:left;color:#0a0f1e">05/09</div>
+  <img class="el tee" data-k="pop" data-r="-3" data-t="7.0" data-d=".3" src="img/pray-blue-black.jpg">
+  <img class="el tee" data-k="pop" data-r="-3" data-t="7.5" data-d=".12" src="img/pray-bottle-green.jpg">
+  <div class="el name" data-k="slam" data-t="7.25" data-d=".2" style="top:1130px;font-size:200px;color:#0a0f1e">PRAY</div>
+</div>
+<div class="scene" id="d5" data-s="8.0" data-e="9.0" style="background:#0a0f1e;color:#fff">
+  <div class="el cnt" data-k="up" data-t="8.0" data-d=".15" style="top:262px;left:60px;width:200px;text-align:left;color:#fff">06/09</div>
+  <img class="el tee" data-k="pop" data-r="3" data-t="8.0" data-d=".3" src="img/worship-white.jpg">
+  <img class="el tee" data-k="pop" data-r="3" data-t="8.5" data-d=".12" src="img/worship-black.jpg">
+  <div class="el sticker" data-k="pop" data-r="8" data-t="8.25" data-d=".25" style="top:262px;left:620px;width:auto;background:#fff;color:#0a0f1e">New</div>
+  <div class="el name" data-k="slam" data-t="8.25" data-d=".2" style="top:1130px;font-size:190px;color:#fff">Worship</div>
+</div>
+<div class="scene" id="d6" data-s="9.0" data-e="10.0" style="background:#5c1328;color:#fff">
+  <div class="el cnt" data-k="up" data-t="9.0" data-d=".15" style="top:262px;left:60px;width:200px;text-align:left;color:#fff">07/09</div>
+  <img class="el tee" data-k="pop" data-r="-3" data-t="9.0" data-d=".3" src="img/praise-black.jpg">
+  <div class="el sticker" data-k="pop" data-r="8" data-t="9.25" data-d=".25" style="top:262px;left:620px;width:auto;background:#fff;color:#5c1328">New</div>
+  <div class="el name" data-k="slam" data-t="9.25" data-d=".2" style="top:1130px;font-size:190px;color:#fff">Praise</div>
+</div>
+<div class="scene" id="d7" data-s="10.0" data-e="12.0" style="background:#c9a24b;color:#0a0f1e">
+  <div class="el cnt" data-k="up" data-t="10.0" data-d=".15" style="top:262px;left:60px;width:200px;text-align:left;color:#0a0f1e">08/09</div>
+  <img class="el tee" data-k="pop" data-r="3" data-t="10.0" data-d=".3" src="img/holy-sand.jpg">
+  <img class="el tee" data-k="pop" data-r="3" data-t="11.0" data-d=".12" src="img/holy-burgundy.jpg">
+  <div class="el sticker" data-k="pop" data-r="8" data-t="10.25" data-d=".25" style="top:262px;left:620px;width:auto;background:#0a0f1e;color:#c9a24b">New</div>
+  <div class="el name" data-k="slam" data-t="10.25" data-d=".2" style="top:1130px;font-size:112px;color:#0a0f1e">Powered By The Holy Spirit</div>
+</div>
+<div class="scene" id="d8" data-s="12.0" data-e="13.5" style="background:#0b3a84;color:#fff">
+  <div class="el cnt" data-k="up" data-t="12.0" data-d=".15" style="top:262px;left:60px;width:200px;text-align:left;color:#fff">09/09</div>
+  <img class="el tee" data-k="pop" data-r="-3" data-t="12.0" data-d=".3" src="img/plans-front.jpg">
+  <img class="el tee" data-k="pop" data-r="-3" data-t="13.0" data-d=".12" src="img/plans-back.jpg">
+  <div class="el sticker" data-k="pop" data-r="8" data-t="12.25" data-d=".25" style="top:262px;left:620px;width:auto;background:#fff;color:#0b3a84">New</div>
+  <div class="el name" data-k="slam" data-t="12.25" data-d=".2" style="top:1130px;font-size:112px;color:#fff">Big Plans, Bigger God</div>
+</div>
+<div class="scene" id="wall" data-s="13.5" data-e="16.5" style="background:#0a0f1e;color:#c9a24b">
+  <div class="el name" data-k="slam" data-t="13.5" data-d=".2" style="top:262px;font-size:92px;color:#c9a24b">The whole collection</div>
+  <img class="el wt" data-k="pop" data-r="-2" data-t="13.75" data-d=".2" src="img/gwom-purple.jpg" style="left:60px;top:420px">
+  <img class="el wt" data-k="pop" data-r="2" data-t="14.0" data-d=".2" src="img/give-burgundy.jpg" style="left:340px;top:420px">
+  <img class="el wt" data-k="pop" data-r="-1" data-t="14.25" data-d=".2" src="img/redeemed-black-front.jpg" style="left:620px;top:420px">
+  <img class="el wt" data-k="pop" data-r="-2" data-t="14.5" data-d=".2" src="img/puh-cream.jpg" style="left:60px;top:768px">
+  <img class="el wt" data-k="pop" data-r="2" data-t="14.75" data-d=".2" src="img/pray-blue-black.jpg" style="left:340px;top:768px">
+  <img class="el wt" data-k="pop" data-r="-1" data-t="15.0" data-d=".2" src="img/worship-white.jpg" style="left:620px;top:768px">
+  <img class="el wt" data-k="pop" data-r="-2" data-t="15.25" data-d=".2" src="img/praise-black.jpg" style="left:60px;top:1116px">
+  <img class="el wt" data-k="pop" data-r="2" data-t="15.5" data-d=".2" src="img/holy-sand.jpg" style="left:340px;top:1116px">
+  <img class="el wt" data-k="pop" data-r="-1" data-t="15.75" data-d=".2" src="img/plans-front.jpg" style="left:620px;top:1116px">
+</div>
+<div class="scene" id="o" data-s="16.5" data-e="20.0" data-last="1" style="background:#0a0f1e;color:#c9a24b">
+  <div class="el cnt" data-k="up" data-t="16.5" data-d=".2" style="top:560px;color:#e3c47a">Create your own</div>
+  <div class="el name" data-k="slam" data-t="16.5" data-d=".25" style="top:620px;font-size:150px;color:#c9a24b">DK FaithWear</div>
+  <div class="el name" data-k="slam" data-t="17.0" data-d=".2" style="top:830px;font-size:84px;color:#fff">Tees from GHS 60</div>
+  <div class="el" data-k="pop" data-r="-2" data-t="17.5" data-d=".25" style="top:1030px"><span class="btn">Order on WhatsApp</span></div>
+  <div class="el url" data-k="up" data-t="18.0" data-d=".25" style="top:1200px">dk-faithwear.netlify.app</div>
+</div>
+<div id="flash"></div></div><script>
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const oc=p=>1-Math.pow(1-p,3);
+const ob=p=>{const c=1.7;return 1+(c+1)*Math.pow(p-1,3)+c*Math.pow(p-1,2)};
+const scenes=[...document.querySelectorAll('.scene')];
+const cuts=scenes.map(s=>+s.dataset.s).filter(x=>x>0);
+window.render=function(t){
+  for(const s of scenes){
+    const S=+s.dataset.s,E=+s.dataset.e,on=t>=S&&t<E;
+    s.style.display=on?'block':'none';if(!on)continue;
+    s.querySelectorAll('.el').forEach(el=>{
+      const a=+el.dataset.t,d=+(el.dataset.d||.3),p=clamp((t-a)/d),k=el.dataset.k,r=+(el.dataset.r||0);
+      let op=1,tf='';
+      if(k==='slam'){op=clamp(p*5);tf=`scale(${1+.55*(1-oc(p))})`}
+      else if(k==='pop'){op=clamp(p*6);tf=`rotate(${r+(1-oc(p))*-9}deg) scale(${.72+.28*ob(p)})`}
+      else{op=oc(p);tf=`translateY(${(1-oc(p))*40}px)`}
+      if(t<a)op=0;
+      if(el.classList.contains('tee')&&p>=1)tf+=` translateY(${Math.sin((t-a)*5)*6}px)`;
+      el.style.opacity=op;el.style.transform=tf;
+    });
+  }
+  let f=0;for(const c of cuts){const d=t-c;if(d>=0&&d<.12)f=.75*(1-d/.12)}
+  document.getElementById('flash').style.opacity=f;
+};
+window.ready=async()=>{await document.fonts.ready;await Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)));};
+</script></body></html>
