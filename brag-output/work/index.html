@@ -1,0 +1,108 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="site/fonts/local.css">
+<style>
+:root{--night:#0a0f1e;--gold:#c9a24b;--gold-hi:#e3c47a;--cream:#efe7d6;--paper:#f6f1e7;--lux:'Bodoni Moda',serif;--sans:'Inter',sans-serif;--display:'Anton',sans-serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--night);width:1080px;height:1920px;overflow:hidden}
+#stage{position:relative;width:1080px;height:1920px;overflow:hidden;background:radial-gradient(900px 700px at var(--gx,30%) 18%,#1a2547 0%,rgba(10,15,30,0) 70%),var(--night);color:#fff;font-family:var(--sans)}
+.scene{position:absolute;inset:0;display:none}
+.el{position:absolute;opacity:0;left:60px;width:820px;text-align:center}
+.lux{white-space:nowrap;left:0!important;width:940px!important;font-family:var(--lux);font-weight:400;line-height:1.02}
+.lux em{font-style:italic;color:var(--gold-hi);font-weight:500}
+.kick{font-family:'IBM Plex Mono',ui-monospace,monospace;font-family:var(--sans);font-weight:500;letter-spacing:.32em;text-transform:uppercase;color:var(--gold);font-size:28px}
+.tee{width:400px;height:500px;object-fit:cover;border-radius:16px;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.sub{font-family:var(--sans);font-weight:400;color:var(--cream);font-size:42px;line-height:1.3}
+.col{position:absolute;top:0;width:360px;opacity:.28}
+.col img{display:block;width:360px;height:450px;object-fit:cover;margin-bottom:0}
+#s1:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,15,30,.55),rgba(10,15,30,.85));z-index:1}
+#s1 .el{z-index:2}
+.row{height:240px;border:1.5px solid rgba(201,162,75,.55);border-radius:20px;background:rgba(255,255,255,.05);text-align:left;padding:34px 40px}
+.row b{display:block;font-family:var(--lux);font-style:italic;font-weight:500;color:var(--gold-hi);font-size:88px;line-height:1}
+.row span{display:block;margin-top:14px;font-size:30px;color:var(--cream)}
+.row i{position:absolute;right:40px;top:78px;font-style:normal;font-family:var(--display);font-size:72px;letter-spacing:.02em}
+.btn{display:inline-block;background:linear-gradient(180deg,var(--gold-hi),var(--gold));color:var(--night);font-weight:600;font-size:40px;padding:28px 64px;border-radius:999px}
+.mono{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:38px;color:var(--cream);letter-spacing:.02em}
+.card{border:1.5px solid rgba(201,162,75,.6);border-radius:20px;background:rgba(255,255,255,.06);padding:44px 32px;height:150px}
+.card span{font-family:var(--lux);font-size:46px;color:#fff}
+.caret{display:inline-block;width:3px;height:48px;background:var(--gold-hi);vertical-align:-8px;margin-left:4px}
+</style></head><body>
+<div id="stage">
+
+<div class="scene" id="s1" data-s="0" data-e="2.667">
+  <div class="col" data-speed="260" style="left:0"></div>
+  <div class="col" data-speed="-190" style="left:360px"></div>
+  <div class="col" data-speed="320" style="left:720px"></div>
+  <div class="el kick" data-t="0.0" data-d=".4" style="top:690px">DK FaithWear &nbsp;·&nbsp; Ghana</div>
+  <div class="el lux" data-t="0.0" data-d=".5" style="top:770px;font-size:128px">Unashamedly</div>
+  <div class="el lux" data-t="0.667" data-d=".5" style="top:910px;font-size:170px"><em>in Christ</em></div>
+</div>
+
+<div class="scene" id="s2" data-s="2.667" data-e="6.0">
+  <div class="el lux" data-t="2.667" data-d=".5" style="top:270px;font-size:100px">Wear the <em>Word.</em></div>
+  <img class="el tee" data-k="pop" data-t="3.0" src="site/assets/img/products/gwom-purple.jpg" style="left:60px;top:420px;width:400px">
+  <img class="el tee" data-k="pop" data-t="3.333" src="site/assets/img/products/give-burgundy.jpg" style="left:480px;top:420px;width:400px">
+  <img class="el tee" data-k="pop" data-t="3.667" src="site/assets/img/products/holy-blue-black.jpg" style="left:60px;top:940px;width:400px">
+  <img class="el tee" data-k="pop" data-t="4.0" src="site/assets/img/products/pray-bottle-green.jpg" style="left:480px;top:940px;width:400px">
+  <div class="el sub" data-t="4.667" data-d=".5" style="top:1462px;font-size:38px">Apparel that carries a word worth wearing.</div>
+</div>
+
+<div class="scene" id="s3" data-s="6.0" data-e="10.0">
+  <img class="el tee" data-k="pop" data-t="6.0" data-float="1" src="site/assets/img/products/give-burgundy.jpg" style="left:160px;top:310px;width:620px;height:775px">
+  <img class="el tee" data-k="fade" data-t="8.0" data-d=".35" data-float="1" src="site/assets/img/products/give-sand.jpg" style="left:160px;top:310px;width:620px;height:775px">
+  <div class="el lux" data-t="6.667" data-d=".5" style="top:1160px;font-size:62px;font-style:italic;white-space:normal;left:60px!important;width:820px!important">Pressed down, shaken together, running over.</div>
+  <div class="el kick" data-t="7.333" data-d=".4" style="top:1360px;font-size:26px">Luke 6:38 &nbsp;·&nbsp; GIVE</div>
+</div>
+
+<div class="scene" id="s4" data-s="10.0" data-e="14.667">
+  <div class="el lux" data-t="10.0" data-d=".5" style="top:290px;font-size:96px">Seed. Root. <em>Fruit.</em></div>
+  <div class="el row" data-t="10.333" data-d=".45" style="top:560px"><b>Seed</b><span>Basic · our most affordable tee</span><i>GHS 60</i></div>
+  <div class="el row" data-t="11.0" data-d=".45" style="top:830px"><b>Root</b><span>Mid-range · 230 GSM, everyday</span><i>GHS 100</i></div>
+  <div class="el row" data-t="11.667" data-d=".45" style="top:1100px"><b>Fruit</b><span>Premium · 320 GSM, heavyweight</span><i>GHS 150</i></div>
+</div>
+
+<div class="scene" id="s5" data-s="14.667" data-e="18.0">
+  <div class="el lux" data-t="14.667" data-d=".5" style="top:310px;font-size:100px">Create your <em>own</em></div>
+  <div class="el card" data-t="15.0" data-d=".4" style="top:560px"><span data-typed="Powered by the Holy Spirit" data-ts="15.2" data-te="16.0"></span></div>
+  <div class="el sub" data-t="15.333" data-d=".5" style="top:790px">Confirmed on WhatsApp before you pay.</div>
+  <img class="el tee" data-k="pop" data-t="16.0" data-float="1" src="site/assets/img/products/holy-burgundy.jpg" style="left:270px;top:1010px;width:400px">
+</div>
+
+<div class="scene" id="s6" data-s="18.0" data-e="20.0" data-last="1">
+  <div class="el lux" data-t="18.0" data-d=".5" style="top:640px;font-size:108px">DK <em>FaithWear</em></div>
+  <div class="el kick" data-t="18.333" data-d=".4" style="top:820px;font-size:26px">Unashamedly in Christ</div>
+  <div class="el" data-k="pop" data-t="18.667" data-d=".45" style="top:960px"><span class="btn">Order on WhatsApp</span></div>
+  <div class="el mono" data-t="19.0" data-d=".4" style="top:1130px">dk-faithwear.netlify.app</div>
+</div>
+
+</div>
+<script>
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x));
+const oc=p=>1-Math.pow(1-p,3);
+const ob=p=>{const c=1.6;return 1+(c+1)*Math.pow(p-1,3)+c*Math.pow(p-1,2)};
+// mosaic
+const tees=['gwom-purple','give-sand','holy-burgundy','pray-bottle-green'];
+document.querySelectorAll('.col').forEach((c,i)=>{let h='';for(let k=0;k<8;k++)h+=`<img src="site/assets/img/products/${tees[(k+i)%4]}.jpg">`;c.innerHTML=h});
+const scenes=[...document.querySelectorAll('.scene')];
+window.render=function(t){
+  document.getElementById('stage').style.setProperty('--gx',(30+Math.sin(t*.35)*25)+'%');
+  for(const s of scenes){
+    const S=+s.dataset.s,E=+s.dataset.e,on=t>=S&&t<E;
+    s.style.display=on?'block':'none'; if(!on)continue;
+    const q=s.dataset.last?0:clamp((t-(E-.3))/.3);
+    s.querySelectorAll('.col').forEach(c=>{const sp=+c.dataset.speed;c.style.transform=`translateY(${-(((t*sp)%1800)+1800)%1800 - (sp<0?0:0)}px)`});
+    s.querySelectorAll('.el').forEach(el=>{
+      const a=+el.dataset.t,d=+(el.dataset.d||.5),p=clamp((t-a)/d),k=el.dataset.k||'up';
+      let op,tf='';
+      if(k==='pop'){op=clamp(p*3);const sc=.82+.18*ob(p);tf=`scale(${sc})`}
+      else if(k==='fade'){op=oc(p)}
+      else{op=oc(p);tf=`translateY(${(1-oc(p))*46}px)`}
+      if(el.dataset.float&&p>=1){tf+=` translateY(${Math.sin((t-a)*2.1)*8}px)`}
+      if(q>0){op*=1-q;tf+=` translateY(${-34*q}px)`}
+      el.style.opacity=op;el.style.transform=tf;
+      const ty=el.querySelector('[data-typed]');
+      if(ty){const txt=ty.dataset.typed,n=Math.floor(txt.length*clamp((t-ty.dataset.ts)/(ty.dataset.te-ty.dataset.ts)));ty.innerHTML=txt.slice(0,n)+(n<txt.length||Math.floor(t*3)%2?'<i class="caret"></i>':'')}
+    });
+  }
+};
+window.ready=async()=>{await document.fonts.ready;await Promise.all([...document.images].map(i=>i.complete?1:new Promise(r=>i.onload=i.onerror=r)));};
+</script></body></html>
